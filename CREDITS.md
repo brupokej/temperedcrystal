@@ -12,6 +12,11 @@ Tempered Crystal ports or adapts code from several related projects. Thanks to t
 all contributors for the efforts to push these games to greater heights and then share back their
 accomplishments. Ported commits will be listed here.
 
+[polishedcrystal](https://github.com/Rangi42/polishedcrystal) by [Rangi42](https://github.com/Rangi42)
+- `make freespace` and its `bankends` tool:
+  [43c2865ad](https://github.com/Rangi42/polishedcrystal/commit/43c2865ade42f8de8db431a4688de4f81967b5e4),
+  [44f986f09](https://github.com/Rangi42/polishedcrystal/commit/44f986f09b0edb31b91f5f05b5c14313b93f9a18)
+
 
 ## Features
 
