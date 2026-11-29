@@ -8,4 +8,4 @@ walk = "UP 1"
 
 [[steps]]
 press = "A"
-until_text = "TIME CAPSULE."
+until_text = "in PCs."
