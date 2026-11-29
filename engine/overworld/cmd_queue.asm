@@ -124,7 +124,7 @@ HandleQueuedCommand:
 	ld h, [hl]
 	ld l, a
 	pop af
-	rst FarCall
+	call FarCall_hl
 	ret
 
 .Jumptable:

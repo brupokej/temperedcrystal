@@ -766,7 +766,7 @@ PokegearRadio_Joypad:
 	ld a, [wPokegearRadioChannelBank]
 	and a
 	ret z
-	rst FarCall
+	call FarCall_hl
 	ret
 
 .left
@@ -1942,7 +1942,7 @@ PlayRadio:
 	ld a, [wPokegearRadioChannelBank]
 	and a
 	jr z, .zero
-	rst FarCall
+	call FarCall_hl
 .zero
 	call DelayFrame
 	jr .loop

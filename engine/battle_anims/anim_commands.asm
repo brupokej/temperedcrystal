@@ -162,7 +162,7 @@ BattleAnimRestoreHuds:
 ; this block should just be "call UpdateBattleHuds"
 	ld hl, UpdateBattleHuds
 	ld a, BANK(UpdatePlayerHUD)
-	rst FarCall
+	call FarCall_hl
 
 	pop af
 	ldh [rWBK], a
