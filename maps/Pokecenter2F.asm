@@ -435,12 +435,6 @@ Script_LeftTimeCapsule:
 	setmapscene TIME_CAPSULE, SCENE_TIMECAPSULE_INITIALIZE
 	end
 
-Pokecenter2FLinkRecordSign:
-	reanchormap
-	special DisplayLinkRecord
-	closetext
-	end
-
 Pokecenter2FMovementData_ReceptionistWalksUpAndLeft_LookRight:
 	slow_step UP
 	slow_step LEFT
@@ -753,7 +747,6 @@ Pokecenter2F_MapEvents:
 	def_coord_events
 
 	def_bg_events
-	bg_event  7,  3, BGEVENT_READ, Pokecenter2FLinkRecordSign
 
 	def_object_events
 	object_event  5,  2, SPRITE_LINK_RECEPTIONIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, Pokecenter2FReceptionistScript, -1
