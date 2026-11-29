@@ -1196,18 +1196,6 @@ _SavingRecordText::
 	line "DON'T TURN OFF!"
 	done
 
-_ReceiveItemText::
-	text_ram wPlayerName
-	text " received"
-	line "@"
-	text_ram wStringBuffer1
-	text "!@"
-	sound_item
-	text_promptbutton
-	text_end
-
-	text_end ; unreferenced
-
 _NoCoinsText::
 	text "You have no coins."
 	prompt

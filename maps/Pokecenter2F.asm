@@ -13,13 +13,6 @@ Pokecenter2F_MapScripts:
 	def_callbacks
 
 Pokecenter2FCheckMysteryGiftScene:
-	special CheckMysteryGift
-	ifequal $0, .done
-	clearevent EVENT_MYSTERY_GIFT_DELIVERY_GUY
-	checkevent EVENT_TEMPORARY_UNTIL_MAP_RELOAD_2
-	iftrue .done
-	sdefer Pokecenter2F_AppearMysteryGiftDeliveryGuy
-.done
 	end
 
 Pokecenter2FLeaveTradeCenterScene:
@@ -32,10 +25,6 @@ Pokecenter2FLeaveColosseumScene:
 
 Pokecenter2FLeaveTimeCapsuleScene:
 	sdefer Script_LeftTimeCapsule
-	end
-
-Pokecenter2F_AppearMysteryGiftDeliveryGuy:
-	setevent EVENT_TEMPORARY_UNTIL_MAP_RELOAD_2
 	end
 
 Script_TradeCenterClosed:
