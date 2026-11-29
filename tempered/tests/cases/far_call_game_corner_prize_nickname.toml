@@ -1,0 +1,22 @@
+setup = """
+	setevent EVENT_GOT_A_POKEMON_FROM_ELM
+	givepoke CHIKORITA, 5
+	giveitem COIN_CASE
+	givecoins 1000
+	warp GOLDENROD_GAME_CORNER, 18, 4
+"""
+
+[[steps]]
+face = "UP"
+
+[[steps]]
+press = "A"
+until_text = "you like?"
+
+[[steps]]
+press = "A"
+until_text = "Is that right?"
+
+[[steps]]
+press = "A"
+until_text = "NICKNAME?"

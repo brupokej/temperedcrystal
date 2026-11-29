@@ -1,0 +1,18 @@
+setup = """
+	setevent EVENT_GOT_A_POKEMON_FROM_ELM
+	givepoke AZUMARILL, 100
+	loadmem wPartyMon1Moves, SUBSTITUTE
+	loadmem wPartyMon1PP, 5
+	warp VIOLET_GYM, 5, 2
+"""
+
+[[steps]]
+face = "UP"
+
+[[steps]]
+press = "A"
+until_text = "FIGHT"
+
+[[steps]]
+press = "A"
+until_text = "made a SUBSTITUTE!"

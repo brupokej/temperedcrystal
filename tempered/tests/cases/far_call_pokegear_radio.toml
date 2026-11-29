@@ -1,0 +1,31 @@
+setup = """
+	setevent EVENT_GOT_A_POKEMON_FROM_ELM
+	setflag ENGINE_POKEGEAR
+	setflag ENGINE_RADIO_CARD
+	warp NEW_BARK_TOWN, 13, 6
+"""
+
+[[steps]]
+press = "START"
+until_text = "▶PACK"
+
+[[steps]]
+press = "DOWN"
+until_text = "key device"
+
+[[steps]]
+press = "A"
+until_text = "SWITCH▶"
+
+[[steps]]
+press = "RIGHT"
+
+[[steps]]
+press = "RIGHT"
+
+[[steps]]
+press = "RIGHT"
+
+[[steps]]
+press = "UP"
+until_text = "OAK's"

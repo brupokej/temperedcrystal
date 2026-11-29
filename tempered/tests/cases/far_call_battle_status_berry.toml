@@ -1,0 +1,17 @@
+setup = """
+	setevent EVENT_GOT_A_POKEMON_FROM_ELM
+	givepoke PIKACHU, 13, PSNCUREBERRY
+	loadmem wPartyMon1Status, 1 << PSN
+	warp VIOLET_GYM, 5, 2
+"""
+
+[[steps]]
+face = "UP"
+
+[[steps]]
+press = "A"
+until_text = "FIGHT"
+
+[[steps]]
+press = "A"
+until_text = "PSNCUREBERRY!"

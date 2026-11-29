@@ -1,0 +1,16 @@
+setup = """
+	setevent EVENT_GOT_A_POKEMON_FROM_ELM
+	warp ROUTE_29, 12, 3
+"""
+
+[[steps]]
+face = "UP"
+
+[[steps]]
+press = "A"
+until_text = "bearing tree."
+
+[[steps]]
+press = "A"
+until_text = "BERRY!"
+

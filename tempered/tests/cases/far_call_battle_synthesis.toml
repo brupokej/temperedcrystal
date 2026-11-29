@@ -1,0 +1,19 @@
+setup = """
+	setevent EVENT_GOT_A_POKEMON_FROM_ELM
+	givepoke VENUSAUR, 100
+	loadmem wPartyMon1Moves, SYNTHESIS
+	loadmem wPartyMon1PP, 5
+	loadmem wPartyMon1HP + 1, 10
+	warp VIOLET_GYM, 5, 2
+"""
+
+[[steps]]
+face = "UP"
+
+[[steps]]
+press = "A"
+until_text = "FIGHT"
+
+[[steps]]
+press = "A"
+until_text = "regained health!"
