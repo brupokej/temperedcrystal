@@ -105,10 +105,7 @@ hLCDCPointer::     db
 hLYOverrideStart:: db
 hLYOverrideEnd::   db
 
-hSerialReceivedNewData::     db
 hSerialConnectionStatus::    db
-hSerialIgnoringInitialData:: db
-hSerialSend::                db
 hSerialReceive::             db
 
 hSCX::           db

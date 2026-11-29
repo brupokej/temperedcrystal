@@ -23,18 +23,6 @@ SaveMenu:
 	scf
 	ret
 
-SaveAfterLinkTrade:
-	call PauseGameLogic
-	farcall StageRTCTimeForSave
-	call SavePokemonData
-	call SaveChecksum
-	call SaveBackupPokemonData
-	call SaveBackupChecksum
-	farcall BackupPartyMonMail
-	farcall SaveRTC
-	call ResumeGameLogic
-	ret
-
 ChangeBoxSaveGame:
 	push de
 	ld hl, ChangeBoxSaveText
@@ -57,17 +45,6 @@ ChangeBoxSaveGame:
 	ret
 .refused
 	pop de
-	ret
-
-Link_SaveGame:
-	call AskOverwriteSaveFile
-	jr c, .refused
-	call PauseGameLogic
-	call _SavingDontTurnOffThePower
-	call ResumeGameLogic
-	and a
-
-.refused
 	ret
 
 MoveMonWOMail_SaveGame:
