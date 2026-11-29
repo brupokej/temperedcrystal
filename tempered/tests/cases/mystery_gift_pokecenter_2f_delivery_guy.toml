@@ -1,9 +1,0 @@
-setup = """
-	setevent EVENT_GOT_A_POKEMON_FROM_ELM
-	setevent EVENT_GAVE_MYSTERY_EGG_TO_ELM
-	clearevent EVENT_MYSTERY_GIFT_DELIVERY_GUY
-	warp POKECENTER_2F, 1, 3
-"""
-
-[[steps]]
-face = "UP"
