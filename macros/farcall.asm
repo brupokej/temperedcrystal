@@ -1,20 +1,18 @@
 ; Far calls to another bank
 
-; There is no difference between `farcall` and `callfar`, except the arbitrary
-; order in which they set `a` and `hl` before calling `FarCall`.
-; We use the more natural name "farcall" for the more common order.
-
-MACRO farcall ; bank, address
-	ld a, BANK(\1)
-	ld hl, \1
+MACRO? farcall ; bank, address
+	assert !(\1 & $8000), "cannot `farcall \1` in RAM"
 	rst FarCall
+	dwb \1, BANK(\1)
 ENDM
 
-MACRO callfar ; address, bank
-	ld hl, \1
-	ld a, BANK(\1)
+MACRO? farjp ; bank, address
+	assert !(\1 & $8000), "cannot `farjp \1` in RAM"
 	rst FarCall
+	dwb \1 | $8000, BANK(\1)
 ENDM
+
+DEF callfar EQUS "farcall"
 
 MACRO homecall
 	ldh a, [hROMBank]

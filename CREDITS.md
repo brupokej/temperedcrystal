@@ -19,6 +19,10 @@ accomplishments. Ported commits will be listed here.
 - `jmp` macro:
   [cf79d5a10](https://github.com/Rangi42/polishedcrystal/commit/cf79d5a10359669186db3fcf9798204334d4169b),
   [6adafaed9](https://github.com/Rangi42/polishedcrystal/commit/6adafaed9542ae476d98f3470caef3fd9bd0196e)
+- `farcall` and `farjp` macros:
+  [782540bf6](https://github.com/Rangi42/polishedcrystal/commit/782540bf652879a5b5ae51fb6ebd35902a221378),
+  [79b4647b5](https://github.com/Rangi42/polishedcrystal/commit/79b4647b5abdf60bd43dacc2cf2b8c7e33ab2289),
+  [2da3fe70b](https://github.com/Rangi42/polishedcrystal/commit/2da3fe70bbf2cbe817bd79cf18726878d7211220)
 
 
 ## Features

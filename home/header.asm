@@ -5,14 +5,29 @@ SECTION "rst0", ROM0[$0000]
 	jp Start
 
 SECTION "rst8", ROM0[$0008]
-FarCall::
-	jp FarCall_hl
-
-SECTION "rst10", ROM0[$0010]
 Bankswitch::
 	ldh [hROMBank], a
 	ld [rROMB], a
 	ret
+
+_de_::
+	push de
+DoNothing:: ; no-optimize stub function
+	ret
+
+SECTION "rst10", ROM0[$0010]
+FarCall::
+; Call the following dab pointer.
+; Preserves af, bc, de, hl.
+	dec sp ; push space for the return bank
+; Stack layout:
+; +1 pointer to function address and bank followed by return location
+; +0 nothing
+	call _RstFarCall
+; Stack layout:
+; +1 return address
+; +0 return bank
+	jmp _ReturnFarCall
 
 SECTION "rst18", ROM0[$0018]
 	rst $38
