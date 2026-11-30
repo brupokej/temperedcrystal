@@ -1,3 +1,2 @@
 GiveOddEgg:
-	farcall _GiveOddEgg
-	ret
+	farjp _GiveOddEgg

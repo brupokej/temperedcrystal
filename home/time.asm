@@ -10,8 +10,7 @@ UpdateTime::
 	xor a
 	ldh [hMinutes], a
 	ldh [hSeconds], a
-	farcall GetTimeOfDay
-	ret
+	farjp GetTimeOfDay
 
 FixDays::
 ; Tempered: There are no time overflows to fix.
@@ -35,8 +34,7 @@ UpdateTime::
 	call GetClock
 	call FixDays
 	call FixTime
-	farcall GetTimeOfDay
-	ret
+	farjp GetTimeOfDay
 
 GetClock::
 ; store clock data in hRTCDayHi-hRTCSeconds
@@ -206,8 +204,7 @@ InitDayOfWeek::
 	jr InitTime ; useless
 
 InitTime::
-	farcall _InitTime
-	ret
+	farjp _InitTime
 
 ClearClock::
 	call .ClearhRTC

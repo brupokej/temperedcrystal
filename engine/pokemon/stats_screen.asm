@@ -98,8 +98,7 @@ StatsScreen_WaitAnim:
 .finish
 	ld hl, wStatsScreenFlags
 	res STATS_SCREEN_ANIMATE_MON, [hl]
-	farcall HDMATransferTilemapToWRAMBank3
-	ret
+	farjp HDMATransferTilemapToWRAMBank3
 
 StatsScreen_SetJumptableIndex:
 	ld a, [wJumptableIndex]

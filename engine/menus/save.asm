@@ -243,8 +243,7 @@ _SaveGameData:
 	call SaveBackupChecksum
 	call UpdateStackTop
 	farcall BackupPartyMonMail
-	farcall SaveRTC
-	ret
+	farjp SaveRTC
 
 UpdateStackTop:
 ; sStackTop appears to be unused.

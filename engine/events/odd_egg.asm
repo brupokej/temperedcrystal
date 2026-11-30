@@ -87,8 +87,7 @@ _GiveOddEgg:
 	ld [wMobileMonNicknamePointer], a
 	ld a, HIGH(wOddEggName)
 	ld [wMobileMonNicknamePointer + 1], a
-	farcall AddMobileMonToParty
-	ret
+	farjp AddMobileMonToParty
 
 .Odd:
 	dname "ODD", MON_NAME_LENGTH + 1

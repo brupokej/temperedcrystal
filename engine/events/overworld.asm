@@ -620,8 +620,7 @@ FlyFunction:
 	farcall RespawnPlayer
 	call DelayFrame
 	call UpdatePlayerSprite
-	farcall LoadOverworldFont
-	ret
+	farjp LoadOverworldFont
 
 WaterfallFunction:
 	call .TryWaterfall
