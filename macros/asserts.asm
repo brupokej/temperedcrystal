@@ -84,3 +84,15 @@ MACRO? end_water_wildmons
 	assert WATER_WILDDATA_LENGTH == x, \
 		"def_water_wildmons {CURRENT_WATER_WILDMONS_MAP}: expected {d:WATER_WILDDATA_LENGTH} bytes, got {d:x}"
 ENDM
+
+MACRO? jmp
+	jp \#
+	if DEF(_DEBUG)
+		; sign-extend a 16-bit address difference to the 32-bit arithmetic space;
+		; this handles jumps which overflow/underflow the HRAM/ROM0 boundary.
+		assert warn, \
+			((((\<_NARG>) - @ + $8000) & $ffff) - $8000) > 127 || \
+			((((\<_NARG>) - @ + $8000) & $ffff) - $8000) < -129, \
+			"jp can be jr"
+	endc
+ENDM

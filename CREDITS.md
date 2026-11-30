@@ -16,6 +16,9 @@ accomplishments. Ported commits will be listed here.
 - `make freespace` and its `bankends` tool:
   [43c2865ad](https://github.com/Rangi42/polishedcrystal/commit/43c2865ade42f8de8db431a4688de4f81967b5e4),
   [44f986f09](https://github.com/Rangi42/polishedcrystal/commit/44f986f09b0edb31b91f5f05b5c14313b93f9a18)
+- `jmp` macro:
+  [cf79d5a10](https://github.com/Rangi42/polishedcrystal/commit/cf79d5a10359669186db3fcf9798204334d4169b),
+  [6adafaed9](https://github.com/Rangi42/polishedcrystal/commit/6adafaed9542ae476d98f3470caef3fd9bd0196e)
 
 
 ## Features
